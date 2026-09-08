@@ -1,0 +1,6 @@
+{
+  "name": "經典 2048 遊戲",
+  "description": "支援鍵盤與觸控操作的經典 2048 數字方塊益智遊戲，含最高分記錄與即時計分。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
